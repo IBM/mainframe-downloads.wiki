@@ -4,8 +4,11 @@ GitHub pages hosted in this repo (gh-pages) will be the new home for some pages 
 
 ## How to submit Requirements, bugs, issues, etc.
 
-if you have a new requirement or if you want to report a finding / bug the Mainframe GitHub Pages (https://ibm.github.io/mainframe-downloads/), please open a GitGub issue. 
-The team will conduct the proper review on your GH issue, will share a roughly estimate and/or might reach out to you if further information is required.
+- if you have a requirement or if you want to report a bug / finding go to the Mainframe GitHub Pages (https://ibm.github.io/mainframe-downloads/), and open a GitHub issue. 
+- If this is a planned request, please include the ETA
+- The team will conduct the proper review on your issue and might reach out to you, if further information is required. 
+- Also, add a label that best describe the GH issue. 
+- Do NOT assign an owner when you create the issue
 
 ## Repo Admins
 
