@@ -17,5 +17,5 @@ GitHub pages hosted in this repo (gh-pages) will be the new home for some pages 
 
 ## Pull-requests
 
-Default branch is gh-pages (not master), on that all, PR must be approved by at least one of the reviewers : @jerryxz-ibm (primarily), @polommmx (Jerry's backup)
+Default branch is gh-pages (not master). PR must be approved by at least one of the reviewers : @jerryxz-ibm (primarily), @polommmx (Jerry's backup). Reach out Polo Miranda if you have further questions on it.
 
