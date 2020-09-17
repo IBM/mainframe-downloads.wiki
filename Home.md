@@ -9,11 +9,10 @@ The team will conduct the proper review on your GH issue, will share a roughly e
 
 ## Repo Admins
 
-Eric Huang (@Incarnation) - Front End Developer
 Jerry X. Zhang (@jerryxz-ibm) - Front End Developer and main approver
 Polo Miranda (@polommmx) -  Manager
 
 ## Pull-requests
 
-Default branch is gh-pages (not master), on that all, PR must be approved by at least one of the reviewers.
+Default branch is gh-pages (not master), on that all, PR must be approved by at least one of the reviewers : @jerryxz-ibm (primarily), @polommmx (Jerry's backup)
 
