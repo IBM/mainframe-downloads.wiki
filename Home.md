@@ -12,8 +12,8 @@ GitHub pages hosted in this repo (gh-pages) will be the new home for some pages 
 
 ## Repo Admins
 
-Jerry X. Zhang (@jerryxz-ibm) - Front End Developer and main approver
-Polo Miranda (@polommmx) -  Manager
+- Jerry X. Zhang (@jerryxz-ibm) - Front End Developer and main approver
+- Polo Miranda (@polommmx) -  DevOps Manager
 
 ## Pull-requests
 
